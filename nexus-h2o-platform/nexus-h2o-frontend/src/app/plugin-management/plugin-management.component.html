@@ -1,0 +1,26 @@
+<div>
+  <h2>Plugin Management</h2>
+  <input type="file" (change)="onFileSelected($event)">
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Version</th>
+      <th>Enabled</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let plugin of plugins">
+      <td>{{ plugin.name }}</td>
+      <td>{{ plugin.version }}</td>
+      <td>{{ plugin.enabled }}</td>
+      <td>
+        <button (click)="install(plugin.id)" [disabled]="plugin.enabled">Install</button>
+        <button (click)="uninstall(plugin.id)" [disabled]="!plugin.enabled">Uninstall</button>
+      </td>
+    </tr>
+  </tbody>
+</table>

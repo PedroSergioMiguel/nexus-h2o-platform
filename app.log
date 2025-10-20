@@ -1,0 +1,11 @@
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.0)
+
+2025-10-20T15:49:14.783Z  INFO 24160 --- [nexus-h2o-core] [           main] c.n.platform.core.NexusH2OApplication    : Starting NexusH2OApplication using Java 21.0.8 with PID 24160 (/app/nexus-h2o-platform/nexus-h2o-core/target/nexus-h2o-core-1.0.0-SNAPSHOT.jar started by jules in /app)
+2025-10-20T15:49:14.787Z  INFO 24160 --- [nexus-h2o-core] [           main] c.n.platform.core.NexusH2OApplication    : No active profile set, falling back to 1 default profile: "default"
